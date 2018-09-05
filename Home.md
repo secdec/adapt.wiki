@@ -1,3 +1,5 @@
+[[resources/adapt-logo.png]]
+
 ## Introduction
 Manual Penetration Testing can be tedious flawed based on the human error component. It takes a significant amount of time to within reason rule out a vulnerability. These man hours while expensive can still leave a security audit ineffective and incomplete. This where automation comes into play. Through automating OWASP top 10 vulnerability tests we can decrease the time required and remove the human element.
 
