@@ -60,7 +60,7 @@ Below is a list of settings and what they control
 &emsp; &emsp; zap_port `<string>`: 8080 <br>
 &emsp; &emsp; &emsp; This setting configures the port OWASP ZAP runs on. <br>
 &emsp; &emsp; api_key `<string>`: 9203935709 <br>
-&emsp; &emsp; &emsp;Sets the api key for OWASP ZAP. Can usually remain as at default,; to use the default, leave as &emsp; &emsp; &emsp; _none_. <br>
+&emsp; &emsp; &emsp;Sets the api key for OWASP ZAP. Can usually remain as at default,; to use the default, leave &emsp; &emsp; &emsp; as  _none_. <br>
 &emsp; &emsp; exclude `<string>`: /logout.php <br>
 &emsp; &emsp; &emsp;This setting configures a list of paths that will not be traversed during testing. <br>
 
