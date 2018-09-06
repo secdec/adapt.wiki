@@ -114,3 +114,15 @@ Please note that command line options override these options inherently. For a b
 &emsp; &emsp; If turned on, OWASP ZAP will close upon script completion. <br> 
 &emsp; zap_hidden `<bool>`: on <br> 
 &emsp; &emsp;If turned on, OWASP ZAP will run as a daemon process. <br>
+
+
+
+### Configure ADAPT Command Line Options
+The following Command Line Options are supported
+
+* --target : Manually set host as target
+* --port : Manually set target port
+* --verbose : Turn on verbose mode
+* -h, --help : Show help
+* --output : specify output file.
+
