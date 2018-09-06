@@ -21,11 +21,11 @@ The last if statement before the return statement is to check if the authenticat
 
 Not all websites have a csrf token, so please follow the according steps below depending on the website you are trying to access: 
 
-No CSRF token: 
+**No CSRF token: **
 
 Place a number sign (#) directly before the variables user_token and payload[“user_token”], as they are not required and will cause the script to crash 
 
-Has CSRF token: 
+**Has CSRF token: **
 
 For the variable user_token, the value that currently contains {“name”:”user_token”} must be changed so it follows the format {“name”:”<tokenParameter>”}, where <tokenParameter> is the name of the cookie, not the value of it. Similarly, for the variable payload[“user_token”], the name must be changed to payload[“<tokenParameter>”] as defined in the previous sentence. 
 
