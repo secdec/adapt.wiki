@@ -7,3 +7,4 @@ After the configuration of the authentication module and config file has been co
 
 <br>
 If the setting "adapt_verbose" is set to "on" then the command line will display progress updates
+[[resources/verbose.png]]
