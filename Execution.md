@@ -3,7 +3,7 @@ After the configuration of the authentication module and config file has been co
 
 * Navigate to your ADAPT source folder 
 * Open a new terminal (ctrl+alt+t) or right click "open in terminal" 
-* Type in the command _./adapt.py_ 
+* Type in the command `./adapt.py` 
 
 If the setting `adapt_verbose` is set to `on` then the command line will display progress updates
 [[resources/verbose.png]]
