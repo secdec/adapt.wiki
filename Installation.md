@@ -11,6 +11,7 @@ a. tar -xvfz adapt.tar.gz
 4. Navigate to the newly decompressed ADAPT folder<br>
 a. Ensure your environment has network access
 5. Execute the install script(install.sh)<br>
-a. Type './install.sh' <br>
-b. When prompted, enter your administrator's password 
+a. `sudo chmod +x install.sh` -ensures install.sh is executable<br>
+b. Type `./install.sh` <br>
+c. When prompted, enter your administrator's password 
 6. ADAPT should now be ready for configuration
